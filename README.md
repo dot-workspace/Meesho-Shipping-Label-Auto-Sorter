@@ -127,4 +127,4 @@ The output will be created as:
 
 Sorted_Labels_By_Carrier.pdf
 
-The [production site](https://meesho-shipping-label-auto-sorter.vercel.app) builds from `main` in [`dot-workspace/Meesho-Shipping-Label-Auto-Sorter`](https://github.com/dot-workspace/Meesho-Shipping-Label-Auto-Sorter) via Vercel.
+The [production site](https://meesho-shipping-label-auto-sorter.vercel.app) builds from `main` in [`dot-workspace/Meesho-Shipping-Label-Auto-Sorter`](https://github.com/dot-workspace/Meesho-Shipping-Label-Auto-Sorter) via Vercel. Merging a pull request into `main` triggers a production deployment.
